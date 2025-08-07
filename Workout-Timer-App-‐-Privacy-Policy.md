@@ -1,4 +1,4 @@
-**Privacy Policy for Workout Timer**
+# **Privacy Policy for Workout Timer**
 *Last updated: 2 Aug 2025*
 
 Your privacy matters. This Privacy Policy explains how Workout Timer (“we,” “our,” or “us”) collects, uses, and protects your information when you use our iOS app.
