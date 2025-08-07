@@ -100,6 +100,6 @@
 ### **٨. تواصل معنا**
 
 إذا كان لديك أي أسئلة أو استفسارات، يمكنك التواصل معنا عبر:
-📧 **\[[[damiandaradev@gmail.com](mailto:damiandaradev@gmail.com)](mailto:damiandaradev@gmail.com)]**
+📧 **damiandaradev@gmail.com**
 
 ---
